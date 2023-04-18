@@ -1,6 +1,6 @@
 ********Welcome to the practise wiki!
-
-This project is a practise on Java JDBC. <br>
+<address> 
+This project is a practise on Java JDBC. 
 Database: bjit_db
 Table: trainee
       Field: id VARCHAR (255)
@@ -21,3 +21,5 @@ pom.xml is updated by adding:
             <version>8.0.32</version>
         </dependency>
     </dependencies>
+
+</address>
