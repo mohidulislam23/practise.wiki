@@ -1,5 +1,4 @@
 ********Welcome to the practise wiki!
-<address> 
 This project is a practise on Java JDBC. 
 Database: bjit_db
 Table: trainee
@@ -22,4 +21,3 @@ pom.xml is updated by adding:
         </dependency>
     </dependencies>
 
-</address>
