@@ -1,6 +1,6 @@
-Welcome to the practise wiki!
+********Welcome to the practise wiki!
 
-This project is a practise on Java JDBC. 
+This project is a practise on Java JDBC. <br>
 Database: bjit_db
 Table: trainee
       Field: id VARCHAR (255)
